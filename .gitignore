@@ -1,0 +1,13 @@
+# participant data: never commit (dataset terms of use)
+data/raw/*
+data/processed/*
+!data/**/.gitkeep
+*.parquet
+# trained models (an SVM stores training records as support vectors)
+models/
+*.joblib
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+.vscode/
